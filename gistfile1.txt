@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Амир</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Фоновое имя */
+    .bg-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 180px;
+      font-weight: bold;
+      opacity: 0.08;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    /* Контент */
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.35);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .about {
+      margin-top: 15px;
+      font-size: 16px;
+      opacity: 0.85;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      color: #333;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-text">АМИР</div>
+
+  <div class="content">
+    <div class="card">
+      <h1>Амир</h1>
+      <p>Добро пожаловать на мой сайт</p>
+      <div class="about">
+        Меня зовут Амир. Я будущий кибер спортсмен с 10 лвл фейсита и так же будущий программист умеющий работать с такими язфками как питон, луа, и также джава. я очень перспективный мальчик с большими амбициями и целями.
+      </div>
+      <button onclick="sayHi()">Нажми меня</button>
+    </div>
+  </div>
+
+  <script>
+    function sayHi() {
+      alert("Привет! Я Амир 👋");
+    }
+  </script>
+</body>
+</html>
